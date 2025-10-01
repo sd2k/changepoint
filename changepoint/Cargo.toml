@@ -29,9 +29,8 @@ rv = { version = "0.18", features = ["process", "arraydist"] }
 nalgebra = { version = "0.32" }
 serde = {version = "1", optional = true, features=["derive"]}
 serde_derive = {version = "1", optional = true}
-ndarray = { version = "0.16", features = ["serde", "approx", "rayon"] }
+ndarray = { version = "0.16", features = ["serde", "approx"] }
 derive_more = "0.99"
-rayon = "1.4"
 num-traits = "0.2"
 approx = "0.5"
 special = "0.10"
